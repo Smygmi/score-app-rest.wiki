@@ -6,13 +6,6 @@ General info about api**************************************************
  * ©Ville Hernesniemi
  * Made with node.js, mysql, fs, express
  *
- * Use Accestoken as a header the following way:
- * {Accestoken : "30535045103169976"}
- *
- * Aquire valid Accestoken for a session from /log_in
- *
- * /log_in and /create_user dont need the header. All other
- * api requests will be blocked without proper header.
  */
 
 api endpoint list*******************************************************
