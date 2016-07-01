@@ -5,7 +5,7 @@ General info about api**************************************************
  * Smygmis_web_server 2016
  * ©Ville Hernesniemi
  * Made with node.js, mysql, fs, express
- *
+ * Frontend is in https://github.com/Smygmi/score-app
  */
 
 api endpoint list*******************************************************
